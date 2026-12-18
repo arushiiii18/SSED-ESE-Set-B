@@ -46,7 +46,7 @@ data:
       - job_name: 'food-ordering-backend'
         metrics_path: '/actuator/prometheus'
         static_configs:
-          - targets: ['10.244.0.3:8080']
+          - targets: ['backend.food-ordering.svc.cluster.local:8080']
 ---
 apiVersion: apps/v1
 kind: Deployment
