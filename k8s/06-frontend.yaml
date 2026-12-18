@@ -16,7 +16,7 @@ spec:
       containers:
         - name: frontend
           image: arushhiiii/food-ordering-frontend:1.0.0
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
           resources:
